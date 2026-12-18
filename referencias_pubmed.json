@@ -1,0 +1,269 @@
+[
+  {
+    "pmid": "33099010",
+    "authors": [
+      "Kappenman ES",
+      "Farrens JL",
+      "Zhang W",
+      "Stewart AX",
+      "Luck SJ"
+    ],
+    "title": "ERP CORE: An open resource for human event-related potential research.",
+    "journal": "NeuroImage",
+    "pubdate": "2021 Jan 15",
+    "volume": "225",
+    "issue": "",
+    "pages": "117465",
+    "doi": "10.1016/j.neuroimage.2020.117465"
+  },
+  {
+    "pmid": "24835663",
+    "authors": [
+      "Cavanagh JF",
+      "Frank MJ"
+    ],
+    "title": "Frontal theta as a mechanism for cognitive control.",
+    "journal": "Trends in cognitive sciences",
+    "pubdate": "2014 Aug",
+    "volume": "18",
+    "issue": "8",
+    "pages": "414-21",
+    "doi": "10.1016/j.tics.2014.04.012"
+  },
+  {
+    "pmid": "24382883",
+    "authors": [
+      "Ullsperger M",
+      "Danielmeier C",
+      "Jocham G"
+    ],
+    "title": "Neurophysiology of performance monitoring and adaptive behavior.",
+    "journal": "Physiological reviews",
+    "pubdate": "2014 Jan",
+    "volume": "94",
+    "issue": "1",
+    "pages": "35-79",
+    "doi": "10.1152/physrev.00041.2012"
+  },
+  {
+    "pmid": "21954390",
+    "authors": [
+      "Danielmeier C",
+      "Ullsperger M"
+    ],
+    "title": "Post-error adjustments.",
+    "journal": "Frontiers in psychology",
+    "pubdate": "2011",
+    "volume": "2",
+    "issue": "",
+    "pages": "233",
+    "doi": "10.3389/fpsyg.2011.00233"
+  },
+  {
+    "pmid": "11577898",
+    "authors": [
+      "Nieuwenhuis S",
+      "Ridderinkhof KR",
+      "Blom J",
+      "Band GP",
+      "Kok A"
+    ],
+    "title": "Error-related brain potentials are differentially related to awareness of response errors: evidence from an antisaccade task.",
+    "journal": "Psychophysiology",
+    "pubdate": "2001 Sep",
+    "volume": "38",
+    "issue": "5",
+    "pages": "752-60",
+    "doi": ""
+  },
+  {
+    "pmid": "33025512",
+    "authors": [
+      "Kirschner H",
+      "Humann J",
+      "Derrfuss J",
+      "Danielmeier C",
+      "Ullsperger M"
+    ],
+    "title": "Neural and behavioral traces of error awareness.",
+    "journal": "Cognitive, affective & behavioral neuroscience",
+    "pubdate": "2021 Jun",
+    "volume": "21",
+    "issue": "3",
+    "pages": "573-591",
+    "doi": "10.3758/s13415-020-00838-w"
+  },
+  {
+    "pmid": "19558398",
+    "authors": [
+      "Olvet DM",
+      "Hajcak G"
+    ],
+    "title": "The stability of error-related brain activity with increasing trials.",
+    "journal": "Psychophysiology",
+    "pubdate": "2009 Sep",
+    "volume": "46",
+    "issue": "5",
+    "pages": "957-61",
+    "doi": "10.1111/j.1469-8986.2009.00848.x"
+  },
+  {
+    "pmid": "1712280",
+    "authors": [
+      "Falkenstein M",
+      "Hohnsbein J",
+      "Hoormann J",
+      "Blanke L"
+    ],
+    "title": "Effects of crossmodal divided attention on late ERP components. II. Error processing in choice reaction tasks.",
+    "journal": "Electroencephalography and clinical neurophysiology",
+    "pubdate": "1991 Jun",
+    "volume": "78",
+    "issue": "6",
+    "pages": "447-55",
+    "doi": "10.1016/0013-4694(91)90062-9"
+  },
+  {
+    "pmid": "10686361",
+    "authors": [
+      "Falkenstein M",
+      "Hoormann J",
+      "Christ S",
+      "Hohnsbein J"
+    ],
+    "title": "ERP components on reaction errors and their functional significance: a tutorial.",
+    "journal": "Biological psychology",
+    "pubdate": "2000 Jan",
+    "volume": "51",
+    "issue": "2-3",
+    "pages": "87-107",
+    "doi": "10.1016/s0301-0511(99)00031-9"
+  },
+  {
+    "pmid": "15482068",
+    "authors": [
+      "Yeung N",
+      "Botvinick MM",
+      "Cohen JD"
+    ],
+    "title": "The neural basis of error detection: conflict monitoring and the error-related negativity.",
+    "journal": "Psychological review",
+    "pubdate": "2004 Oct",
+    "volume": "111",
+    "issue": "4",
+    "pages": "931-959",
+    "doi": "10.1037/0033-295x.111.4.939"
+  },
+  {
+    "pmid": "22463389",
+    "authors": [
+      "Steinborn MB",
+      "Flehmig HC",
+      "Bratzke D",
+      "Schröter H"
+    ],
+    "title": "Error reactivity in self-paced performance: Highly-accurate individuals exhibit largest post-error slowing.",
+    "journal": "Quarterly journal of experimental psychology (2006)",
+    "pubdate": "2012",
+    "volume": "65",
+    "issue": "4",
+    "pages": "624-31",
+    "doi": "10.1080/17470218.2012.660962"
+  },
+  {
+    "pmid": "38741351",
+    "authors": [
+      "Clayson PE",
+      "Rocha HA",
+      "McDonald JB",
+      "Baldwin SA",
+      "Larson MJ"
+    ],
+    "title": "A registered report of a two-site study of variations of the flanker task: ERN experimental effects and data quality.",
+    "journal": "Psychophysiology",
+    "pubdate": "2024 Sep",
+    "volume": "61",
+    "issue": "9",
+    "pages": "e14607",
+    "doi": "10.1111/psyp.14607"
+  },
+  {
+    "pmid": "19129388",
+    "authors": [
+      "Cavanagh JF",
+      "Cohen MX",
+      "Allen JJ"
+    ],
+    "title": "Prelude to and resolution of an error: EEG phase synchrony reveals cognitive control dynamics during action monitoring.",
+    "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+    "pubdate": "2009 Jan 7",
+    "volume": "29",
+    "issue": "1",
+    "pages": "98-105",
+    "doi": "10.1523/JNEUROSCI.4137-08.2009"
+  },
+  {
+    "pmid": "29592655",
+    "authors": [
+      "Gehring WJ",
+      "Goss B",
+      "Coles MGH",
+      "Meyer DE",
+      "Donchin E"
+    ],
+    "title": "The Error-Related Negativity.",
+    "journal": "Perspectives on psychological science : a journal of the Association for Psychological Science",
+    "pubdate": "2018 Mar",
+    "volume": "13",
+    "issue": "2",
+    "pages": "200-204",
+    "doi": "10.1177/1745691617715310"
+  },
+  {
+    "pmid": "11595276",
+    "authors": [
+      "Le Van Quyen M",
+      "Foucher J",
+      "Lachaux J",
+      "Rodriguez E",
+      "Lutz A",
+      "Martinerie J",
+      "Varela FJ"
+    ],
+    "title": "Comparison of Hilbert transform and wavelet methods for the analysis of neuronal synchrony.",
+    "journal": "Journal of neuroscience methods",
+    "pubdate": "2001 Oct 30",
+    "volume": "111",
+    "issue": "2",
+    "pages": "83-98",
+    "doi": "10.1016/s0165-0270(01)00372-7"
+  },
+  {
+    "pmid": "5970176",
+    "authors": [
+      "Rabbitt PM"
+    ],
+    "title": "Error correction time without external error signals.",
+    "journal": "Nature",
+    "pubdate": "1966 Oct 22",
+    "volume": "212",
+    "issue": "5060",
+    "pages": "438",
+    "doi": "10.1038/212438a0"
+  },
+  {
+    "pmid": "26358052",
+    "authors": [
+      "Van der Borght L",
+      "Schouppe N",
+      "Notebaert W"
+    ],
+    "title": "Improved memory for error feedback.",
+    "journal": "Psychological research",
+    "pubdate": "2016 Nov",
+    "volume": "80",
+    "issue": "6",
+    "pages": "1049-1058",
+    "doi": "10.1007/s00426-015-0705-6"
+  }
+]
